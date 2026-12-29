@@ -6,7 +6,7 @@
 
 **v2.2.1 · macOS 13+ · Apple Silicon · 中文界面 · 本机保存**
 
-[下载 Mac 应用](https://github.com/dalaoplan/GradDiary/releases/download/v2.2.1/GradDiary-2.2.1-macOS-arm64.zip)　[图文手册](docs/guide.md)　[PDF 手册](docs/GradDiary.pdf)　[从源码构建](#从源码构建)　[发布说明](docs/release.md)
+[下载 Mac 安装包（PKG）](https://github.com/dalaoplan/GradDiary/releases/download/v2.2.1/GradDiary-2.2.1-macOS-arm64.pkg)　[图文手册](docs/guide.md)　[PDF 手册](docs/GradDiary.pdf)　[从源码构建](#从源码构建)　[发布说明](docs/release.md)
 
 ![今日概览，示例数据](docs/images/home.png)
 
@@ -19,9 +19,11 @@
 
 ## 安装
 
-在 [v2.2.1 发布页](https://github.com/dalaoplan/GradDiary/releases/tag/v2.2.1) 下载 `GradDiary-2.2.1-macOS-arm64.zip`，解压后将「研究生生存日记.app」拖入「应用程序」。GitHub 自动生成的 Source code 压缩包只含源码。
+在 [v2.2.1 发布页](https://github.com/dalaoplan/GradDiary/releases/tag/v2.2.1) 下载 `GradDiary-2.2.1-macOS-arm64.pkg`，双击后点「继续」和「安装」，按提示验证身份。完成后从「应用程序」打开研究生生存日记。
 
-本版采用本地临时签名，未经 Apple 公证，macOS 可能阻止首次打开。可选择从源码构建。升级前请先在「设置 → 本地备份」导出 JSON。
+如需手动安装，下载同名 ZIP，解压后将「研究生生存日记.app」拖入「应用程序」。GitHub 自动生成的 Source code 压缩包只含源码。
+
+PKG 未签名，应用采用本地临时签名，未经 Apple 公证，macOS 可能阻止首次打开。可选择从源码构建。升级前请先在「设置 → 本地备份」导出 JSON。
 
 ## 从源码构建
 
@@ -29,6 +31,7 @@
 
 ```sh
 bash scripts/build.sh
+bash scripts/installer.sh  # 可选，生成安装包
 open "build/研究生生存日记.app"
 ```
 

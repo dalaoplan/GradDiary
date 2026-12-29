@@ -10,6 +10,6 @@
 
 ## 下载与安装
 
-适用于 macOS 13 及以上的 Apple Silicon Mac。下载 GradDiary-2.2.1-macOS-arm64.zip，解压后将应用拖入「应用程序」。升级前请先导出 JSON 并退出旧版。此版本使用临时签名，未做 Developer ID 签名或 Apple 公证，系统可能阻止打开。也可按 README 从源码构建。
+适用于 macOS 13 及以上的 Apple Silicon Mac。双击 GradDiary-2.2.1-macOS-arm64.pkg 按提示安装。安装包未签名。也可下载 GradDiary-2.2.1-macOS-arm64.zip，解压后将应用拖入「应用程序」。升级前请先导出 JSON 并退出旧版。此版本使用临时签名，未做 Developer ID 签名或 Apple 公证，系统可能阻止打开。也可按 README 从源码构建。
 
 附件包含 SHA-256 校验文件和中文图文手册 GradDiary.pdf。源码采用 Apache License 2.0。

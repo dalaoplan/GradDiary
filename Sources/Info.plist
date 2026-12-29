@@ -1,0 +1,11 @@
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>研究生生存日记</string>
+<key>CFBundleExecutable</key><string>GradGuide</string>
+<key>CFBundleIdentifier</key><string>local.gradguide.desktop</string>
+<key>CFBundleVersion</key><string>18</string>
+<key>CFBundleShortVersionString</key><string>2.2.1</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>App</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>

@@ -1,0 +1,11 @@
+.DS_Store
+build/
+dist/
+node_modules/
+*.app/
+*.zip
+*.log
+*.json
+*.p12
+*.mobileprovision
+.env*
